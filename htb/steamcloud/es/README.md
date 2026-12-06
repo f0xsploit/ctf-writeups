@@ -152,7 +152,7 @@ A continuación, listamos los pods disponibles mediante `kubeletctl`:
 kubeletctl pods -s 10.129.96.167
 ```
 
-![list-pods](../assets/imgs/pods.list.svg)
+<img src="../assets/imgs/pods.list.svg" alt="list-pods" style="max-width:100%; height:auto; display:block;">
 
 > Si tienes problemas con la configuración de `kubetctl`, puedes probar la opción `--ignoreconfig`.
 
@@ -166,7 +166,8 @@ También podemos automatizar la comprobación de los contenedores en los que es 
 kubeletctl --server 10.129.96.167 scan rce
 ```
 
-![scan-rce-pods](../assets/imgs/scan-rce-pods.svg)
+
+<img src="../assets/imgs/scan-rce-pods.svg" alt="scan-rce-pods" style="max-width:100%; height:auto; display:block;">
 
 El símbolo `+` indica que `kubeletctl` ha identificado que podemos ejecutar comandos en el contenedor correspondiente. En este caso, elegimos `nginx`.
 
