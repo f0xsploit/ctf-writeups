@@ -63,7 +63,7 @@ nmap -sCV -p22,2379,2380,8443,10249,10250,10256 -oA scanTcpVersionPorts "$IP_TAR
 
 ![nmap-version-scan](../assets/imgs/scanTcpVersionPorts.svg)
 
-Como vemos, el campo SAN de los certificados mostrados indica que fueron emitidos por una autoridad de certificación (CA) privada para un clúster de Kubernetes. Esto se debe a que las CA públicas tienen prohibido desde 2015 [^1] emitir certificados para nombres internos como `localhost` o `steamcloud`, y para rangos de IP privadas como `10.129.96.167`. La presencia de nombres como `kubernetes.default.svc.cluster.local` en el SAN confirma que se trata de una CA privada, típica de un clúster de Kubernetes.
+Como vemos, el campo SAN de los certificados mostrados indica que fueron emitidos por una autoridad de certificación (CA) privada para un clúster de Kubernetes. Esto se debe a que las CA públicas tienen prohibido desde 2015 emitir certificados para nombres internos como `localhost` o `steamcloud`, y para rangos de IP privadas como `10.129.96.167`. La presencia de nombres como `kubernetes.default.svc.cluster.local` en el SAN confirma que se trata de una CA privada, típica de un clúster de Kubernetes.
 
 Interpretemos la salida de `nmap`.
 
@@ -165,7 +165,7 @@ kubeletctl -s 10.129.96.167 -c nginx -p nginx -n default exec 'cat /etc/passwd'
 
 ![cat-etc-passwd](../assets/imgs/rce-cat-etc-passwd.svg)
 
-Según HackTricks [^2], la ruta para buscar el token, `ca.crt` y el namespace es `/var/run/secrets/kubernetes.io/serviceaccount`, pero solo si el automount está habilitado. También podríamos buscar esta ruta filtrando el archivo `pods.json` que obtuvimos anteriormente. Listamos esta ruta para verificar.
+Según HackTricks, la ruta para buscar el token, `ca.crt` y el namespace es `/var/run/secrets/kubernetes.io/serviceaccount`, pero solo si el automount está habilitado. También podríamos buscar esta ruta filtrando el archivo `pods.json` que obtuvimos anteriormente. Listamos esta ruta para verificar.
 
 ```bash
 kubeletctl -s 10.129.96.167 -c nginx -p nginx -n default exec 'ls -l /var/run/secrets/kubernetes.io/serviceaccount'
@@ -327,7 +327,7 @@ Espero que te haya gustado esta humilde guía. Te dejo las referencias abajo y u
 
 ## Referencias
 
-[^1] [internal-name](https://cabforum.org/working-groups/server/internal-names/)
-[^2]: Enumeración de Kubernetes. Disponible en: [kubernetes-enumeration](https://cloud.hacktricks.wiki/es/pentesting-cloud/kubernetes-security/kubernetes-enumeration.html)
-Seguridad de contenedores. Disponible en: [container-security](https://hacktricks.wiki/es/linux-hardening/containers-namespaces/container-security/index.html)
-[Kubernetes-Security-Testin](https://payloadplayground.com/blog/kubernetes-security-testing)
+1. [internal-name](https://cabforum.org/working-groups/server/internal-names/)
+2. [kubernetes-enumeration](https://cloud.hacktricks.wiki/es/pentesting-cloud/kubernetes-security/kubernetes-enumeration.html)
+3. [container-security](https://hacktricks.wiki/es/linux-hardening/containers-namespaces/container-security/index.html)
+4. [Kubernetes-Security-Testin](https://payloadplayground.com/blog/kubernetes-security-testing)
