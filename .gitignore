@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+*.nmap
+*.xml
+*.gnmap
+ffuf_*.json
+*.log
+*.tmp.svg
+*.tmp.png
+clipboard_*
+.env
+*.local
