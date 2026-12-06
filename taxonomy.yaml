@@ -1,9 +1,3 @@
-# taxonomy.yaml — fuente de verdad de tags del repo
-# Reglas:
-#   - kebab-case, minúsculas, sin acentos, sin espacios.
-#   - Un tag nuevo se agrega aquí ANTES de usarlo en un writeup.
-#   - Si dos tags significan lo mismo, se elige uno y se borra el otro.
-
 tech:
   # SO
   ubuntu-16-04: Ubuntu 16.04
@@ -37,6 +31,16 @@ tech:
   nibbleblog: NibbleBlog
   tomcat: Tomcat
   gitlab: GitLab
+  # Contenedores / orquestación
+  kubernetes: Kubernetes
+  minikube: minikube
+  docker: Docker
+  containerd: containerd
+  # Componentes de Kubernetes
+  etcd: etcd
+  kubelet: Kubelet
+  kube-apiserver: Kubernetes API Server
+  kube-proxy: kube-proxy
 
 vuln:
   sqli: SQL Injection
@@ -59,6 +63,12 @@ vuln:
   nosecure-ldap: LDAP without signing
   file-inclusion: File Inclusion
   deserialization: Deserialization
+  anonymous-kubelet: Kubelet con acceso anónimo
+  rbac-misconfiguration: RBAC mal configurado
+  hostpath-mount: Montaje hostPath
+  service-account-token: Token de ServiceAccount expuesto
+  container-escape: Escape de contenedor
+  privileged-pod: Pod privilegiado
 
 recon:
   manual-recon: Manual Recon
@@ -73,6 +83,8 @@ recon:
   bloodhound: BloodHound
   gobuster: Gobuster
   wfuzz: Wfuzz
+  kubernetes-enum: Enumeración de Kubernetes
+  api-enum: Enumeración de API
 
 tools:
   nmap: Nmap
@@ -91,6 +103,8 @@ tools:
   hashcat: Hashcat
   sqlmap: sqlmap
   curl: curl
+  kubectl: kubectl
+  kubeletctl: kubeletctl
 
 privesc:
   gtfobins-vi: "GTFOBins – vi"
@@ -107,6 +121,10 @@ privesc:
   kernel-exploit: Kernel Exploit
   docker-group: Docker Group
   capabilities: Linux Capabilities
+  hostpath-mount: Montaje hostPath
+  pod-creation: Creación de pods
+  service-account-token: Token de ServiceAccount
+  container-escape: Escape de contenedor
 
 post:
   tty-shell: TTY Shell
@@ -117,3 +135,5 @@ post:
   psexec: PsExec
   ssh-key-persistence: SSH Key Persistence
   file-transfer: File Transfer
+  container-escape: Escape de contenedor
+  host-fs-access: Acceso al filesystem del host
