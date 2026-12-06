@@ -1,50 +1,54 @@
 # CTF Writeups
 
-Writeups de máquinas y retos de CTF resueltos por [f0xsploit](https://github.com/f0xsploit).
+CTF machine and challenge writeups by [f0xsploit](https://github.com/f0xsploit).
 
-Contenido educativo y de documentación personal sobre Hack The Box, TryHackMe y otras plataformas.
+Educational content and personal documentation on Hack The Box, TryHackMe, and other platforms.
 
-## Plataformas
+*Read this in [English](README.md) / [Español](README.es.md).*
 
-- [Hack The Box](https://www.hackthebox.com/)
-- [TryHackMe](https://tryhackme.com/)
-
-## Estructura del repositorio
+## Repository structure
 
 ```text
 ctf-writeups/
 ├── htb/          # Hack The Box
 │   └── steamcloud/
-│       ├── README.md
+│       ├── en/
+│       │   └── README.md
+│       ├── es/
+│       │   └── README.md
 │       └── assets/
 ├── thm/          # TryHackMe
-├── other/        # Otras plataformas
-├── taxonomy.yaml # Fuente de verdad de tags
+├── taxonomy.yaml
 ├── LICENSE
-└── README.md
+├── README.md
+└── README.es.md
 ```
 
-## Índice de writeups
+## Writeup index
 
 ### Hack The Box
 
-| Máquina | Dificultad | Sistema |Técnicas| Publicado | Writeup |
-|---------|------------|---------|-|-------|---------|
-|SteamCloud|Easy|Linux|kubernetes,hostpath,rbac|2026-12-06|[Ver](./htb/steamcloud/README.md)|
-
+| Machine | Difficulty | OS | Techniques | Published | Writeup |
+|---|---|---|---|---|---|
+| [SteamCloud](https://app.hackthebox.com/machines/SteamCloud) | Easy | Linux | kubernetes, hostpath, rbac | 2026-12-06 | [EN](./htb/steamcloud/en/README.md) · [ES](./htb/steamcloud/es/README.md) |
 
 ### TryHackMe
 
-(pendiente)
+_(pending)_
 
-## Aviso
+### Other platforms
 
-Todos los writeups corresponden a máquinas o retos retirados, o se publican con permiso. No se publican flags activas ni soluciones de contenido vigente. El contenido tiene fines educativos y de documentación personal.
+_(pending)_
 
-## Licencia
+## Disclaimer
 
-Este proyecto está bajo la [Licencia MIT](./LICENSE).
+All writeups cover retired machines or challenges. No active flags or solutions for live content are published. The content is for educational and personal documentation purposes.
 
-## Contacto
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
+
+## Contact
 
 - GitHub: [f0xsploit](https://github.com/f0xsploit)
+
