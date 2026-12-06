@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="1136.36" height="541.32" xmlns="http://www.w3.org/2000/svg">
+<rect width="1134.36" height="539.32" fill="#282a36" rx="10.00" ry="10.00" stroke="#313244" stroke-width="1.00" x="0.50px" y="0.50px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#f8f8f2" clip-path="url(#terminalMask)">
+<text x="28.00px" y="75.25px" xml:space="preserve">Resources                                       Non-Resource URLs                     Resource Names   Verbs
+</text><text x="28.00px" y="95.50px" xml:space="preserve">selfsubjectaccessreviews.authorization.k8s.io   []                                    []               [create]
+</text><text x="28.00px" y="115.75px" xml:space="preserve">selfsubjectrulesreviews.authorization.k8s.io    []                                    []               [create]
+</text><text x="28.00px" y="136.00px" xml:space="preserve">pods                                            []                                    []               [get create list]
+</text><text x="28.00px" y="156.25px" xml:space="preserve">                                                [/.well-known/openid-configuration]   []               [get]
+</text><text x="28.00px" y="176.50px" xml:space="preserve">                                                [/api/*]                              []               [get]
+</text><text x="28.00px" y="196.75px" xml:space="preserve">                                                [/api]                                []               [get]
+</text><text x="28.00px" y="217.00px" xml:space="preserve">                                                [/apis/*]                             []               [get]
+</text><text x="28.00px" y="237.25px" xml:space="preserve">                                                [/apis]                               []               [get]
+</text><text x="28.00px" y="257.50px" xml:space="preserve">                                                [/healthz]                            []               [get]
+</text><text x="28.00px" y="277.75px" xml:space="preserve">                                                [/healthz]                            []               [get]
+</text><text x="28.00px" y="298.00px" xml:space="preserve">                                                [/livez]                              []               [get]
+</text><text x="28.00px" y="318.25px" xml:space="preserve">                                                [/livez]                              []               [get]
+</text><text x="28.00px" y="338.50px" xml:space="preserve">                                                [/openapi/*]                          []               [get]
+</text><text x="28.00px" y="358.75px" xml:space="preserve">                                                [/openapi]                            []               [get]
+</text><text x="28.00px" y="379.00px" xml:space="preserve">                                                [/openid/v1/jwks]                     []               [get]
+</text><text x="28.00px" y="399.25px" xml:space="preserve">                                                [/readyz]                             []               [get]
+</text><text x="28.00px" y="419.50px" xml:space="preserve">                                                [/readyz]                             []               [get]
+</text><text x="28.00px" y="439.75px" xml:space="preserve">                                                [/version/]                           []               [get]
+</text><text x="28.00px" y="460.00px" xml:space="preserve">                                                [/version/]                           []               [get]
+</text><text x="28.00px" y="480.25px" xml:space="preserve">                                                [/version]                            []               [get]
+</text><text x="28.00px" y="500.50px" xml:space="preserve">                                                [/version]                            []               [get]
+</text>
+</g>
+<svg x="0.00px" y="0.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg></svg>

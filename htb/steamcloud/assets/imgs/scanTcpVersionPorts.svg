@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="2698.86" height="2545.83" xmlns="http://www.w3.org/2000/svg">
+<rect width="2696.86" height="2543.83" fill="#282a36" rx="10.00" ry="10.00" stroke="#313244" stroke-width="1.00" x="0.50px" y="0.50px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#f8f8f2" clip-path="url(#terminalMask)">
+<text x="28.00px" y="75.25px" xml:space="preserve"># Nmap 7.991 scan initiated Fri Dec  4 11:05:35 2026 as: /usr/lib/nmap/nmap --privileged -sCV -p22,2379,2380,8443,10249,10250,10256 -oA scanTcpVersionPorts 10.129.96.167
+</text><text x="28.00px" y="95.50px" xml:space="preserve">Nmap scan report for 10.129.96.167
+</text><text x="28.00px" y="115.75px" xml:space="preserve">Host is up (0.11s latency).
+</text><text x="28.00px" y="136.00px" xml:space="preserve">
+</text><text x="28.00px" y="156.25px" xml:space="preserve">PORT      STATE SERVICE          VERSION
+</text><text x="28.00px" y="176.50px" xml:space="preserve">22/tcp    open  ssh              OpenSSH 7.9p1 Debian 10+deb10u2 (protocol 2.0)
+</text><text x="28.00px" y="196.75px" xml:space="preserve">| ssh-hostkey: 
+</text><text x="28.00px" y="217.00px" xml:space="preserve">|   2048 fc:fb:90:ee:7c:73:a1:d4:bf:87:f8:71:e8:44:c6:3c (RSA)
+</text><text x="28.00px" y="237.25px" xml:space="preserve">|   256 46:83:2b:1b:01:db:71:64:6a:3e:27:cb:53:6f:81:a1 (ECDSA)
+</text><text x="28.00px" y="257.50px" xml:space="preserve">|_  256 1d:8d:d3:41:f3:ff:a4:37:e8:ac:78:08:89:c2:e3:c5 (ED25519)
+</text><text x="28.00px" y="277.75px" xml:space="preserve">2379/tcp  open  ssl/etcd-client?
+</text><text x="28.00px" y="298.00px" xml:space="preserve">| tls-alpn: 
+</text><text x="28.00px" y="318.25px" xml:space="preserve">|_  h2
+</text><text x="28.00px" y="338.50px" xml:space="preserve">|_ssl-date: TLS randomness does not represent time
+</text><text x="28.00px" y="358.75px" xml:space="preserve">| ssl-cert: Subject: commonName=steamcloud
+</text><text x="28.00px" y="379.00px" xml:space="preserve">| Subject Alternative Name: DNS:localhost, DNS:steamcloud, IP Address:10.129.96.167, IP Address:127.0.0.1, IP Address:0:0:0:0:0:0:0:1
+</text><text x="28.00px" y="399.25px" xml:space="preserve">| Not valid before: 2026-12-04T15:53:13
+</text><text x="28.00px" y="419.50px" xml:space="preserve">|_Not valid after:  2027-12-04T15:53:13
+</text><text x="28.00px" y="439.75px" xml:space="preserve">2380/tcp  open  ssl/etcd-server?
+</text><text x="28.00px" y="460.00px" xml:space="preserve">| tls-alpn: 
+</text><text x="28.00px" y="480.25px" xml:space="preserve">|_  h2
+</text><text x="28.00px" y="500.50px" xml:space="preserve">|_ssl-date: TLS randomness does not represent time
+</text><text x="28.00px" y="520.75px" xml:space="preserve">| ssl-cert: Subject: commonName=steamcloud
+</text><text x="28.00px" y="541.00px" xml:space="preserve">| Subject Alternative Name: DNS:localhost, DNS:steamcloud, IP Address:10.129.96.167, IP Address:127.0.0.1, IP Address:0:0:0:0:0:0:0:1
+</text><text x="28.00px" y="561.25px" xml:space="preserve">| Not valid before: 2026-12-04T15:53:13
+</text><text x="28.00px" y="581.50px" xml:space="preserve">|_Not valid after:  2027-12-04T15:53:13
+</text><text x="28.00px" y="601.75px" xml:space="preserve">8443/tcp  open  ssl/http         Golang net/http server
+</text><text x="28.00px" y="622.00px" xml:space="preserve">|_http-title: Site doesn&apos;t have a title (application/json).
+</text><text x="28.00px" y="642.25px" xml:space="preserve">| tls-alpn: 
+</text><text x="28.00px" y="662.50px" xml:space="preserve">|   h2
+</text><text x="28.00px" y="682.75px" xml:space="preserve">|_  http/1.1
+</text><text x="28.00px" y="703.00px" xml:space="preserve">| ssl-cert: Subject: commonName=minikube/organizationName=system:masters
+</text><text x="28.00px" y="723.25px" xml:space="preserve">| Subject Alternative Name: DNS:minikubeCA, DNS:control-plane.minikube.internal, DNS:kubernetes.default.svc.cluster.local, DNS:kubernetes.default.svc, DNS:kubernetes.default, DNS:kubernetes, DNS:localhost, IP Address:10.129.96.167, IP Address:10.96.0.1, IP Address:127.0.0.1, IP Address:10.0.0.1
+</text><text x="28.00px" y="743.50px" xml:space="preserve">| Not valid before: 2026-12-03T15:53:10
+</text><text x="28.00px" y="763.75px" xml:space="preserve">|_Not valid after:  2029-12-03T15:53:10
+</text><text x="28.00px" y="784.00px" xml:space="preserve">|_ssl-date: TLS randomness does not represent time
+</text><text x="28.00px" y="804.25px" xml:space="preserve">| fingerprint-strings: 
+</text><text x="28.00px" y="824.50px" xml:space="preserve">|   FourOhFourRequest: 
+</text><text x="28.00px" y="844.75px" xml:space="preserve">|     HTTP/1.0 403 Forbidden
+</text><text x="28.00px" y="865.00px" xml:space="preserve">|     Audit-Id: f213d0ad-3566-44f3-adb1-13cb5d6223eb
+</text><text x="28.00px" y="885.25px" xml:space="preserve">|     Cache-Control: no-cache, private
+</text><text x="28.00px" y="905.50px" xml:space="preserve">|     Content-Type: application/json
+</text><text x="28.00px" y="925.75px" xml:space="preserve">|     X-Content-Type-Options: nosniff
+</text><text x="28.00px" y="946.00px" xml:space="preserve">|     X-Kubernetes-Pf-Flowschema-Uid: 953d1b8f-2372-4413-b4f7-cfd57c4b0ff9
+</text><text x="28.00px" y="966.25px" xml:space="preserve">|     X-Kubernetes-Pf-Prioritylevel-Uid: ce6c059e-dac0-4f4f-ade7-662f8681c43a
+</text><text x="28.00px" y="986.50px" xml:space="preserve">|     Date: Fri, 04 Dec 2026 16:05:14 GMT
+</text><text x="28.00px" y="1006.75px" xml:space="preserve">|     Content-Length: 212
+</text><text x="28.00px" y="1027.00px" xml:space="preserve">|     {&quot;kind&quot;:&quot;Status&quot;,&quot;apiVersion&quot;:&quot;v1&quot;,&quot;metadata&quot;:{},&quot;status&quot;:&quot;Failure&quot;,&quot;message&quot;:&quot;forbidden: User &quot;system:anonymous&quot; cannot get path &quot;/nice ports,/Trinity.txt.bak&quot;&quot;,&quot;reason&quot;:&quot;Forbidden&quot;,&quot;details&quot;:{},&quot;code&quot;:403}
+</text><text x="28.00px" y="1047.25px" xml:space="preserve">|   GetRequest: 
+</text><text x="28.00px" y="1067.50px" xml:space="preserve">|     HTTP/1.0 403 Forbidden
+</text><text x="28.00px" y="1087.75px" xml:space="preserve">|     Audit-Id: ab1a4b54-9c32-4263-af31-8c26d1b7a8fc
+</text><text x="28.00px" y="1108.00px" xml:space="preserve">|     Cache-Control: no-cache, private
+</text><text x="28.00px" y="1128.25px" xml:space="preserve">|     Content-Type: application/json
+</text><text x="28.00px" y="1148.50px" xml:space="preserve">|     X-Content-Type-Options: nosniff
+</text><text x="28.00px" y="1168.75px" xml:space="preserve">|     X-Kubernetes-Pf-Flowschema-Uid: 953d1b8f-2372-4413-b4f7-cfd57c4b0ff9
+</text><text x="28.00px" y="1189.00px" xml:space="preserve">|     X-Kubernetes-Pf-Prioritylevel-Uid: ce6c059e-dac0-4f4f-ade7-662f8681c43a
+</text><text x="28.00px" y="1209.25px" xml:space="preserve">|     Date: Fri, 04 Dec 2026 16:05:14 GMT
+</text><text x="28.00px" y="1229.50px" xml:space="preserve">|     Content-Length: 185
+</text><text x="28.00px" y="1249.75px" xml:space="preserve">|     {&quot;kind&quot;:&quot;Status&quot;,&quot;apiVersion&quot;:&quot;v1&quot;,&quot;metadata&quot;:{},&quot;status&quot;:&quot;Failure&quot;,&quot;message&quot;:&quot;forbidden: User &quot;system:anonymous&quot; cannot get path &quot;/&quot;&quot;,&quot;reason&quot;:&quot;Forbidden&quot;,&quot;details&quot;:{},&quot;code&quot;:403}
+</text><text x="28.00px" y="1270.00px" xml:space="preserve">|   HTTPOptions: 
+</text><text x="28.00px" y="1290.25px" xml:space="preserve">|     HTTP/1.0 403 Forbidden
+</text><text x="28.00px" y="1310.50px" xml:space="preserve">|     Audit-Id: 0953139a-b422-4db9-ae1b-ea63b8c4abb1
+</text><text x="28.00px" y="1330.75px" xml:space="preserve">|     Cache-Control: no-cache, private
+</text><text x="28.00px" y="1351.00px" xml:space="preserve">|     Content-Type: application/json
+</text><text x="28.00px" y="1371.25px" xml:space="preserve">|     X-Content-Type-Options: nosniff
+</text><text x="28.00px" y="1391.50px" xml:space="preserve">|     X-Kubernetes-Pf-Flowschema-Uid: 953d1b8f-2372-4413-b4f7-cfd57c4b0ff9
+</text><text x="28.00px" y="1411.75px" xml:space="preserve">|     X-Kubernetes-Pf-Prioritylevel-Uid: ce6c059e-dac0-4f4f-ade7-662f8681c43a
+</text><text x="28.00px" y="1432.00px" xml:space="preserve">|     Date: Fri, 04 Dec 2026 16:05:14 GMT
+</text><text x="28.00px" y="1452.25px" xml:space="preserve">|     Content-Length: 189
+</text><text x="28.00px" y="1472.50px" xml:space="preserve">|_    {&quot;kind&quot;:&quot;Status&quot;,&quot;apiVersion&quot;:&quot;v1&quot;,&quot;metadata&quot;:{},&quot;status&quot;:&quot;Failure&quot;,&quot;message&quot;:&quot;forbidden: User &quot;system:anonymous&quot; cannot options path &quot;/&quot;&quot;,&quot;reason&quot;:&quot;Forbidden&quot;,&quot;details&quot;:{},&quot;code&quot;:403}
+</text><text x="28.00px" y="1492.75px" xml:space="preserve">10249/tcp open  http             Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+</text><text x="28.00px" y="1513.00px" xml:space="preserve">|_http-title: Site doesn&apos;t have a title (text/plain; charset=utf-8).
+</text><text x="28.00px" y="1533.25px" xml:space="preserve">10250/tcp open  ssl/http         Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+</text><text x="28.00px" y="1553.50px" xml:space="preserve">|_ssl-date: TLS randomness does not represent time
+</text><text x="28.00px" y="1573.75px" xml:space="preserve">| ssl-cert: Subject: commonName=steamcloud@1796399595
+</text><text x="28.00px" y="1594.00px" xml:space="preserve">| Subject Alternative Name: DNS:steamcloud
+</text><text x="28.00px" y="1614.25px" xml:space="preserve">| Not valid before: 2026-12-04T14:53:14
+</text><text x="28.00px" y="1634.50px" xml:space="preserve">|_Not valid after:  2027-12-04T14:53:14
+</text><text x="28.00px" y="1654.75px" xml:space="preserve">| tls-alpn: 
+</text><text x="28.00px" y="1675.00px" xml:space="preserve">|   h2
+</text><text x="28.00px" y="1695.25px" xml:space="preserve">|_  http/1.1
+</text><text x="28.00px" y="1715.50px" xml:space="preserve">|_http-title: Site doesn&apos;t have a title (text/plain; charset=utf-8).
+</text><text x="28.00px" y="1735.75px" xml:space="preserve">10256/tcp open  http             Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+</text><text x="28.00px" y="1756.00px" xml:space="preserve">|_http-title: Site doesn&apos;t have a title (text/plain; charset=utf-8).
+</text><text x="28.00px" y="1776.25px" xml:space="preserve">1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+</text><text x="28.00px" y="1796.50px" xml:space="preserve">SF-Port8443-TCP:V=7.991%T=SSL%I=7%D=12/4%Time=6B12E4DD%P=x86_64-pc-linux-g
+</text><text x="28.00px" y="1816.75px" xml:space="preserve">SF:nu%r(GetRequest,22F,&quot;HTTP/1\.0\x20403\x20Forbidden\r\nAudit-Id:\x20ab1a
+</text><text x="28.00px" y="1837.00px" xml:space="preserve">SF:4b54-9c32-4263-af31-8c26d1b7a8fc\r\nCache-Control:\x20no-cache,\x20priv
+</text><text x="28.00px" y="1857.25px" xml:space="preserve">SF:ate\r\nContent-Type:\x20application/json\r\nX-Content-Type-Options:\x20
+</text><text x="28.00px" y="1877.50px" xml:space="preserve">SF:nosniff\r\nX-Kubernetes-Pf-Flowschema-Uid:\x20953d1b8f-2372-4413-b4f7-c
+</text><text x="28.00px" y="1897.75px" xml:space="preserve">SF:fd57c4b0ff9\r\nX-Kubernetes-Pf-Prioritylevel-Uid:\x20ce6c059e-dac0-4f4f
+</text><text x="28.00px" y="1918.00px" xml:space="preserve">SF:-ade7-662f8681c43a\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2016:05:14\x2
+</text><text x="28.00px" y="1938.25px" xml:space="preserve">SF:0GMT\r\nContent-Length:\x20185\r\n\r\n{\&quot;kind\&quot;:\&quot;Status\&quot;,\&quot;apiVersion
+</text><text x="28.00px" y="1958.50px" xml:space="preserve">SF:\&quot;:\&quot;v1\&quot;,\&quot;metadata\&quot;:{},\&quot;status\&quot;:\&quot;Failure\&quot;,\&quot;message\&quot;:\&quot;forbidde
+</text><text x="28.00px" y="1978.75px" xml:space="preserve">SF:n:\x20User\x20\\\&quot;system:anonymous\\\&quot;\x20cannot\x20get\x20path\x20\\\&quot;
+</text><text x="28.00px" y="1999.00px" xml:space="preserve">SF:/\\\&quot;\&quot;,\&quot;reason\&quot;:\&quot;Forbidden\&quot;,\&quot;details\&quot;:{},\&quot;code\&quot;:403}\n&quot;)%r(HTT
+</text><text x="28.00px" y="2019.25px" xml:space="preserve">SF:POptions,233,&quot;HTTP/1\.0\x20403\x20Forbidden\r\nAudit-Id:\x200953139a-b4
+</text><text x="28.00px" y="2039.50px" xml:space="preserve">SF:22-4db9-ae1b-ea63b8c4abb1\r\nCache-Control:\x20no-cache,\x20private\r\n
+</text><text x="28.00px" y="2059.75px" xml:space="preserve">SF:Content-Type:\x20application/json\r\nX-Content-Type-Options:\x20nosniff
+</text><text x="28.00px" y="2080.00px" xml:space="preserve">SF:\r\nX-Kubernetes-Pf-Flowschema-Uid:\x20953d1b8f-2372-4413-b4f7-cfd57c4b
+</text><text x="28.00px" y="2100.25px" xml:space="preserve">SF:0ff9\r\nX-Kubernetes-Pf-Prioritylevel-Uid:\x20ce6c059e-dac0-4f4f-ade7-6
+</text><text x="28.00px" y="2120.50px" xml:space="preserve">SF:62f8681c43a\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2016:05:14\x20GMT\r\
+</text><text x="28.00px" y="2140.75px" xml:space="preserve">SF:nContent-Length:\x20189\r\n\r\n{\&quot;kind\&quot;:\&quot;Status\&quot;,\&quot;apiVersion\&quot;:\&quot;v1
+</text><text x="28.00px" y="2161.00px" xml:space="preserve">SF:\&quot;,\&quot;metadata\&quot;:{},\&quot;status\&quot;:\&quot;Failure\&quot;,\&quot;message\&quot;:\&quot;forbidden:\x20U
+</text><text x="28.00px" y="2181.25px" xml:space="preserve">SF:ser\x20\\\&quot;system:anonymous\\\&quot;\x20cannot\x20options\x20path\x20\\\&quot;/\\
+</text><text x="28.00px" y="2201.50px" xml:space="preserve">SF:\&quot;\&quot;,\&quot;reason\&quot;:\&quot;Forbidden\&quot;,\&quot;details\&quot;:{},\&quot;code\&quot;:403}\n&quot;)%r(FourOh
+</text><text x="28.00px" y="2221.75px" xml:space="preserve">SF:FourRequest,24A,&quot;HTTP/1\.0\x20403\x20Forbidden\r\nAudit-Id:\x20f213d0ad
+</text><text x="28.00px" y="2242.00px" xml:space="preserve">SF:-3566-44f3-adb1-13cb5d6223eb\r\nCache-Control:\x20no-cache,\x20private\
+</text><text x="28.00px" y="2262.25px" xml:space="preserve">SF:r\nContent-Type:\x20application/json\r\nX-Content-Type-Options:\x20nosn
+</text><text x="28.00px" y="2282.50px" xml:space="preserve">SF:iff\r\nX-Kubernetes-Pf-Flowschema-Uid:\x20953d1b8f-2372-4413-b4f7-cfd57
+</text><text x="28.00px" y="2302.75px" xml:space="preserve">SF:c4b0ff9\r\nX-Kubernetes-Pf-Prioritylevel-Uid:\x20ce6c059e-dac0-4f4f-ade
+</text><text x="28.00px" y="2323.00px" xml:space="preserve">SF:7-662f8681c43a\r\nDate:\x20Fri,\x2004\x20Dec\x202026\x2016:05:14\x20GMT
+</text><text x="28.00px" y="2343.25px" xml:space="preserve">SF:\r\nContent-Length:\x20212\r\n\r\n{\&quot;kind\&quot;:\&quot;Status\&quot;,\&quot;apiVersion\&quot;:\
+</text><text x="28.00px" y="2363.50px" xml:space="preserve">SF:&quot;v1\&quot;,\&quot;metadata\&quot;:{},\&quot;status\&quot;:\&quot;Failure\&quot;,\&quot;message\&quot;:\&quot;forbidden:\x
+</text><text x="28.00px" y="2383.75px" xml:space="preserve">SF:20User\x20\\\&quot;system:anonymous\\\&quot;\x20cannot\x20get\x20path\x20\\\&quot;/nic
+</text><text x="28.00px" y="2404.00px" xml:space="preserve">SF:e\x20ports,/Trinity\.txt\.bak\\\&quot;\&quot;,\&quot;reason\&quot;:\&quot;Forbidden\&quot;,\&quot;details\
+</text><text x="28.00px" y="2424.25px" xml:space="preserve">SF:&quot;:{},\&quot;code\&quot;:403}\n&quot;);
+</text><text x="28.00px" y="2444.50px" xml:space="preserve">Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+</text><text x="28.00px" y="2464.75px" xml:space="preserve">
+</text><text x="28.00px" y="2485.00px" xml:space="preserve">Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+</text><text x="28.00px" y="2505.25px" xml:space="preserve"># Nmap done at Fri Dec  4 11:06:21 2026 -- 1 IP address (1 host up) scanned in 45.96 seconds
+</text>
+</g>
+<svg x="0.00px" y="0.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg></svg>

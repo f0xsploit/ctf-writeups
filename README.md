@@ -1,6 +1,6 @@
 # CTF Writeups
 
-Writeups de máquinas y retos de CTF resueltos por [f0xspl0it](https://github.com/f0xsploit).
+Writeups de máquinas y retos de CTF resueltos por [f0xsploit](https://github.com/f0xsploit).
 
 Contenido educativo y de documentación personal sobre Hack The Box, TryHackMe y otras plataformas.
 

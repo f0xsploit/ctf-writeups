@@ -1,0 +1,119 @@
+# taxonomy.yaml — fuente de verdad de tags del repo
+# Reglas:
+#   - kebab-case, minúsculas, sin acentos, sin espacios.
+#   - Un tag nuevo se agrega aquí ANTES de usarlo en un writeup.
+#   - Si dos tags significan lo mismo, se elige uno y se borra el otro.
+
+tech:
+  # SO
+  ubuntu-16-04: Ubuntu 16.04
+  ubuntu-18-04: Ubuntu 18.04
+  ubuntu-20-04: Ubuntu 20.04
+  debian: Debian
+  windows-7: Windows 7
+  windows-10: Windows 10
+  windows-server-2016: Windows Server 2016
+  windows-server-2019: Windows Server 2019
+  # Servicios / stacks
+  apache: Apache
+  nginx: Nginx
+  php: PHP
+  nodejs: Node.js
+  python: Python
+  mysql: MySQL
+  mssql: MSSQL
+  postgresql: PostgreSQL
+  smb: SMB
+  ldap: LDAP
+  kerberos: Kerberos
+  dns: DNS
+  active-directory: Active Directory
+  # CMS / apps
+  magento-1: Magento 1.x
+  magento-2: Magento 2.x
+  wordpress: WordPress
+  joomla: Joomla
+  drupal: Drupal
+  nibbleblog: NibbleBlog
+  tomcat: Tomcat
+  gitlab: GitLab
+
+vuln:
+  sqli: SQL Injection
+  blind-sqli: Blind SQL Injection
+  xss: Cross-Site Scripting
+  ssrf: Server-Side Request Forgery
+  lfi: Local File Inclusion
+  rfi: Remote File Inclusion
+  arbitrary-file-upload: Arbitrary File Upload
+  rce: Remote Code Execution
+  default-credentials: Default Credentials
+  password-in-description: Password in LDAP Description
+  webshell-exposed: Exposed Webshell
+  writable-cron: Writable Cron Script
+  ms17-010: MS17-010 (EternalBlue)
+  as-rep-roasting: AS-REP Roasting
+  kerberoasting: Kerberoasting
+  dcsync: DCSync
+  writedacl-abuse: WriteDACL Abuse
+  nosecure-ldap: LDAP without signing
+  file-inclusion: File Inclusion
+  deserialization: Deserialization
+
+recon:
+  manual-recon: Manual Recon
+  nmap-scripts: Nmap NSE Scripts
+  smb-enum: SMB Enumeration
+  ldap-enum: LDAP Enumeration
+  kerberos-enum: Kerberos Enumeration
+  rpc-enum: RPC Enumeration
+  dns-enum: DNS Enumeration
+  cms-enum: CMS Enumeration
+  web-enum: Web Enumeration
+  bloodhound: BloodHound
+  gobuster: Gobuster
+  wfuzz: Wfuzz
+
+tools:
+  nmap: Nmap
+  gobuster: Gobuster
+  wfuzz: Wfuzz
+  ffuf: ffuf
+  burpsuite: Burp Suite
+  metasploit: Metasploit
+  searchsploit: Searchsploit
+  impacket: Impacket
+  bloodhound: BloodHound
+  crackmapexec: CrackMapExec
+  rpcclient: rpcclient
+  smbclient: smbclient
+  john: John the Ripper
+  hashcat: Hashcat
+  sqlmap: sqlmap
+  curl: curl
+
+privesc:
+  gtfobins-vi: "GTFOBins – vi"
+  gtfobins-nmap: "GTFOBins – nmap"
+  gtfobins-find: "GTFOBins – find"
+  gtfobins-less: "GTFOBins – less"
+  sudo-nopasswd: sudo NOPASSWD
+  suid: SUID Abuse
+  path-hijacking: PATH Hijacking
+  cron-abuse: Cron Abuse
+  writedacl-abuse: WriteDACL Abuse
+  dcsync: DCSync
+  kerberoasting: Kerberoasting
+  kernel-exploit: Kernel Exploit
+  docker-group: Docker Group
+  capabilities: Linux Capabilities
+
+post:
+  tty-shell: TTY Shell
+  reverse-shell: Reverse Shell
+  meterpreter: Meterpreter
+  pivoting: Pivoting
+  secretsdump: Secretsdump
+  psexec: PsExec
+  ssh-key-persistence: SSH Key Persistence
+  file-transfer: File Transfer

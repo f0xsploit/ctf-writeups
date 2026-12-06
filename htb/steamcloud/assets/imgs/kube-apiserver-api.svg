@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="776.43" height="606.30" xmlns="http://www.w3.org/2000/svg">
+<rect width="750.43" height="580.30" fill="#1e1e2e" rx="10.00" ry="10.00" filter="url(#shadow)" stroke="#313244" stroke-width="1.00" x="12.00px" y="12.00px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#cdd6f4" clip-path="url(#terminalMask)">
+<text x="40.00px" y="87.25px" xml:space="preserve">HTTP/2 403 
+</text><text x="40.00px" y="107.50px" xml:space="preserve">audit-id: 3acf2075-eb6d-4109-b505-71bfa154cfc0
+</text><text x="40.00px" y="127.75px" xml:space="preserve">cache-control: no-cache, private
+</text><text x="40.00px" y="148.00px" xml:space="preserve">content-type: application/json
+</text><text x="40.00px" y="168.25px" xml:space="preserve">x-content-type-options: nosniff
+</text><text x="40.00px" y="188.50px" xml:space="preserve">x-kubernetes-pf-flowschema-uid: 8afb0d27-256c-4622-be01-094b51bcd1c9
+</text><text x="40.00px" y="208.75px" xml:space="preserve">x-kubernetes-pf-prioritylevel-uid: f9a85e6b-932e-45db-b475-9f7c4cbc7d70
+</text><text x="40.00px" y="229.00px" xml:space="preserve">content-length: 236
+</text><text x="40.00px" y="249.25px" xml:space="preserve">date: Sat, 05 Dec 2026 22:44:13 GMT
+</text><text x="40.00px" y="269.50px" xml:space="preserve">
+</text><text x="40.00px" y="289.75px" xml:space="preserve">{
+</text><text x="40.00px" y="310.00px" xml:space="preserve">  &quot;kind&quot;: &quot;Status&quot;,
+</text><text x="40.00px" y="330.25px" xml:space="preserve">  &quot;apiVersion&quot;: &quot;v1&quot;,
+</text><text x="40.00px" y="350.50px" xml:space="preserve">  &quot;metadata&quot;: {
+</text><text x="40.00px" y="370.75px" xml:space="preserve">    
+</text><text x="40.00px" y="391.00px" xml:space="preserve">  },
+</text><text x="40.00px" y="411.25px" xml:space="preserve">  &quot;status&quot;: &quot;Failure&quot;,
+</text><text x="40.00px" y="431.50px" xml:space="preserve">  &quot;message&quot;: &quot;forbidden: User \&quot;system:anonymous\&quot; cannot get path \&quot;/api\&quot;&quot;,
+</text><text x="40.00px" y="451.75px" xml:space="preserve">  &quot;reason&quot;: &quot;Forbidden&quot;,
+</text><text x="40.00px" y="472.00px" xml:space="preserve">  &quot;details&quot;: {
+</text><text x="40.00px" y="492.25px" xml:space="preserve">    
+</text><text x="40.00px" y="512.50px" xml:space="preserve">  },
+</text><text x="40.00px" y="532.75px" xml:space="preserve">  &quot;code&quot;: 403
+</text><text x="40.00px" y="553.00px" xml:space="preserve">}</text>
+</g>
+<svg x="12.00px" y="12.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg><defs><filter id="shadow" filterUnits="userSpaceOnUse"><feGaussianBlur in="SourceAlpha" stdDeviation="16.00"/><feOffset result="offsetblur" dx="0.00" dy="6.00"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>

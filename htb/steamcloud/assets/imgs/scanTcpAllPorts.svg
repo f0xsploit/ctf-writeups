@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="1475.64" height="419.58" xmlns="http://www.w3.org/2000/svg">
+<rect width="1473.64" height="417.58" fill="#282a36" rx="10.00" ry="10.00" stroke="#313244" stroke-width="1.00" x="0.50px" y="0.50px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#f8f8f2" clip-path="url(#terminalMask)">
+<text x="28.00px" y="75.25px" xml:space="preserve"># Nmap 7.991 scan initiated Fri Dec  4 11:05:03 2026 as: /usr/lib/nmap/nmap --privileged -sS -n -Pn -vvv -p- --min-rate 5000 -oA scanTcpAllPorts 10.129.96.167
+</text><text x="28.00px" y="95.50px" xml:space="preserve">Nmap scan report for 10.129.96.167
+</text><text x="28.00px" y="115.75px" xml:space="preserve">Host is up, received user-set (0.11s latency).
+</text><text x="28.00px" y="136.00px" xml:space="preserve">Scanned at 2026-12-04 11:05:03 -05 for 14s
+</text><text x="28.00px" y="156.25px" xml:space="preserve">Not shown: 65528 closed tcp ports (reset)
+</text><text x="28.00px" y="176.50px" xml:space="preserve">PORT      STATE SERVICE     REASON
+</text><text x="28.00px" y="196.75px" xml:space="preserve">22/tcp    open  ssh         syn-ack ttl 63
+</text><text x="28.00px" y="217.00px" xml:space="preserve">2379/tcp  open  etcd-client syn-ack ttl 63
+</text><text x="28.00px" y="237.25px" xml:space="preserve">2380/tcp  open  etcd-server syn-ack ttl 63
+</text><text x="28.00px" y="257.50px" xml:space="preserve">8443/tcp  open  https-alt   syn-ack ttl 63
+</text><text x="28.00px" y="277.75px" xml:space="preserve">10249/tcp open  unknown     syn-ack ttl 63
+</text><text x="28.00px" y="298.00px" xml:space="preserve">10250/tcp open  unknown     syn-ack ttl 63
+</text><text x="28.00px" y="318.25px" xml:space="preserve">10256/tcp open  unknown     syn-ack ttl 63
+</text><text x="28.00px" y="338.50px" xml:space="preserve">
+</text><text x="28.00px" y="358.75px" xml:space="preserve">Read data files from: /usr/share/nmap
+</text><text x="28.00px" y="379.00px" xml:space="preserve"># Nmap done at Fri Dec  4 11:05:17 2026 -- 1 IP address (1 host up) scanned in 14.30 seconds
+</text>
+</g>
+<svg x="0.00px" y="0.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg></svg>

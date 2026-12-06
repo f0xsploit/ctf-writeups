@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="722.86" height="524.34" xmlns="http://www.w3.org/2000/svg">
+<rect width="696.86" height="498.34" fill="#1e1e2e" rx="10.00" ry="10.00" filter="url(#shadow)" stroke="#313244" stroke-width="1.00" x="12.00px" y="12.00px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#cdd6f4" clip-path="url(#terminalMask)">
+<text x="40.00px" y="87.25px" xml:space="preserve">HTTP/2 200 
+</text><text x="40.00px" y="107.50px" xml:space="preserve">audit-id: 024485a6-beec-4136-97d5-f4e45cabf678
+</text><text x="40.00px" y="127.75px" xml:space="preserve">cache-control: no-cache, private
+</text><text x="40.00px" y="148.00px" xml:space="preserve">content-type: application/json
+</text><text x="40.00px" y="168.25px" xml:space="preserve">x-kubernetes-pf-flowschema-uid: 8afb0d27-256c-4622-be01-094b51bcd1c9
+</text><text x="40.00px" y="188.50px" xml:space="preserve">x-kubernetes-pf-prioritylevel-uid: f9a85e6b-932e-45db-b475-9f7c4cbc7d70
+</text><text x="40.00px" y="208.75px" xml:space="preserve">content-length: 263
+</text><text x="40.00px" y="229.00px" xml:space="preserve">date: Sat, 05 Dec 2026 22:43:18 GMT
+</text><text x="40.00px" y="249.25px" xml:space="preserve">
+</text><text x="40.00px" y="269.50px" xml:space="preserve">{
+</text><text x="40.00px" y="289.75px" xml:space="preserve">  &quot;major&quot;: &quot;1&quot;,
+</text><text x="40.00px" y="310.00px" xml:space="preserve">  &quot;minor&quot;: &quot;22&quot;,
+</text><text x="40.00px" y="330.25px" xml:space="preserve">  &quot;gitVersion&quot;: &quot;v1.22.3&quot;,
+</text><text x="40.00px" y="350.50px" xml:space="preserve">  &quot;gitCommit&quot;: &quot;c92036820499fedefec0f847e2054d824aea6cd1&quot;,
+</text><text x="40.00px" y="370.75px" xml:space="preserve">  &quot;gitTreeState&quot;: &quot;clean&quot;,
+</text><text x="40.00px" y="391.00px" xml:space="preserve">  &quot;buildDate&quot;: &quot;2021-10-27T18:35:25Z&quot;,
+</text><text x="40.00px" y="411.25px" xml:space="preserve">  &quot;goVersion&quot;: &quot;go1.16.9&quot;,
+</text><text x="40.00px" y="431.50px" xml:space="preserve">  &quot;compiler&quot;: &quot;gc&quot;,
+</text><text x="40.00px" y="451.75px" xml:space="preserve">  &quot;platform&quot;: &quot;linux/amd64&quot;
+</text><text x="40.00px" y="472.00px" xml:space="preserve">}</text>
+</g>
+<svg x="12.00px" y="12.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg><defs><filter id="shadow" filterUnits="userSpaceOnUse"><feGaussianBlur in="SourceAlpha" stdDeviation="16.00"/><feOffset result="offsetblur" dx="0.00" dy="6.00"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>
