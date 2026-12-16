@@ -4,17 +4,17 @@ name: NodeBlog
 htb_id: yyy
 os: Linux
 difficulty: easy
-release_date: 2026-12-13
+release_date: 2026-12-16
 summary: >
   NodeBlog es una máquina Linux fácil con una aplicación Node.js/Express en el puerto 5000. El acceso inicial combina un bypass de autenticación mediante NoSQL injection, una XXE para leer server.js y una deserialización insegura de la cookie auth con node-serialize para obtener RCE. La escalada reutiliza credenciales de MongoDB para sudo y root.
 cves: [CVE-2017-5941]
 tags:
   tech:    [nodejs, express, mongodb, xml]
-  vuln:    [nosql-injection, xxe, insecure-deserialization, rce]
-  recon:   [nmap, ffuf, whatweb, curl]
-  tools:   [burp-suite, foxyproxy, netcat, node, mongo]
+  vuln:    [nosql-injection, xxe, deserialization, rce]
+  recon:   [manual-recon, port-recon, service-enum, web-enum, directory-fuzzing, header-analysis]
+  tools:   [nmap, ffuf, whatweb, curl, burpsuite, foxyproxy, netcat, node, mongo]
   privesc: [sudo, credential-reuse]
-  post:    [tty-upgrade, flag-read]
+  post:    [tty-shell, flag-read]
 ---
 
 # NodeBlog
