@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="1439.64" height="274.33" xmlns="http://www.w3.org/2000/svg">
+<rect width="1437.64" height="272.33" fill="#282a36" rx="10.00" ry="10.00" stroke="#313244" stroke-width="1.00" x="0.50px" y="0.50px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#f8f8f2" clip-path="url(#terminalMask)">
+<text x="10.00px" y="45.25px" xml:space="preserve"># Nmap 7.991 scan initiated Mon Dec  7 18:49:12 2026 as: /usr/lib/nmap/nmap --privileged -sS -n -Pn -vvv -p- --min-rate 5000 -oA scanTcpAllPorts 10.129.96.160
+</text><text x="10.00px" y="65.50px" xml:space="preserve">Nmap scan report for 10.129.96.160
+</text><text x="10.00px" y="85.75px" xml:space="preserve">Host is up, received user-set (0.11s latency).
+</text><text x="10.00px" y="106.00px" xml:space="preserve">Scanned at 2026-12-07 18:49:12 -05 for 14s
+</text><text x="10.00px" y="126.25px" xml:space="preserve">Not shown: 65533 closed tcp ports (reset)
+</text><text x="10.00px" y="146.50px" xml:space="preserve">PORT     STATE SERVICE REASON
+</text><text x="10.00px" y="166.75px" xml:space="preserve">22/tcp   open  ssh     syn-ack ttl 63
+</text><text x="10.00px" y="187.00px" xml:space="preserve">5000/tcp open  upnp    syn-ack ttl 63
+</text><text x="10.00px" y="207.25px" xml:space="preserve">
+</text><text x="10.00px" y="227.50px" xml:space="preserve">Read data files from: /usr/share/nmap
+</text><text x="10.00px" y="247.75px" xml:space="preserve"># Nmap done at Mon Dec  7 18:49:26 2026 -- 1 IP address (1 host up) scanned in 14.09 seconds
+</text>
+</g>
+<svg x="0.00px" y="0.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg></svg>

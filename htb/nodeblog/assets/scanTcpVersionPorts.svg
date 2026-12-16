@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg width="1287.86" height="375.58" xmlns="http://www.w3.org/2000/svg">
+<rect width="1285.86" height="373.58" fill="#282a36" rx="10.00" ry="10.00" stroke="#313244" stroke-width="1.00" x="0.50px" y="0.50px"/>
+<g font-family="Iosevka Nerd Font" font-size="15.00px" fill="#f8f8f2" clip-path="url(#terminalMask)">
+<text x="10.00px" y="45.25px" xml:space="preserve"># Nmap 7.991 scan initiated Mon Dec  7 18:49:53 2026 as: /usr/lib/nmap/nmap --privileged -sCV -p22,5000 -oA scanTcpVersionPorts 10.129.96.160
+</text><text x="10.00px" y="65.50px" xml:space="preserve">Nmap scan report for 10.129.96.160
+</text><text x="10.00px" y="85.75px" xml:space="preserve">Host is up (0.11s latency).
+</text><text x="10.00px" y="106.00px" xml:space="preserve">
+</text><text x="10.00px" y="126.25px" xml:space="preserve">PORT     STATE SERVICE VERSION
+</text><text x="10.00px" y="146.50px" xml:space="preserve">22/tcp   open  ssh     OpenSSH 8.2p1 Ubuntu 4ubuntu0.3 (Ubuntu Linux; protocol 2.0)
+</text><text x="10.00px" y="166.75px" xml:space="preserve">| ssh-hostkey: 
+</text><text x="10.00px" y="187.00px" xml:space="preserve">|   3072 ea:84:21:a3:22:4a:7d:f9:b5:25:51:79:83:a4:f5:f2 (RSA)
+</text><text x="10.00px" y="207.25px" xml:space="preserve">|   256 b8:39:9e:f4:88:be:aa:01:73:2d:10:fb:44:7f:84:61 (ECDSA)
+</text><text x="10.00px" y="227.50px" xml:space="preserve">|_  256 22:21:e9:f4:85:90:87:45:16:1f:73:36:41:ee:3b:32 (ED25519)
+</text><text x="10.00px" y="247.75px" xml:space="preserve">5000/tcp open  http    Node.js (Express middleware)
+</text><text x="10.00px" y="268.00px" xml:space="preserve">|_http-title: Blog
+</text><text x="10.00px" y="288.25px" xml:space="preserve">Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+</text><text x="10.00px" y="308.50px" xml:space="preserve">
+</text><text x="10.00px" y="328.75px" xml:space="preserve">Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+</text><text x="10.00px" y="349.00px" xml:space="preserve"># Nmap done at Mon Dec  7 18:50:09 2026 -- 1 IP address (1 host up) scanned in 16.30 seconds
+</text>
+</g>
+<svg x="0.00px" y="0.00px"><circle cx="13.50" cy="12.00" r="5.50" fill="#FF5A54"/><circle cx="32.50" cy="12.00" r="5.50" fill="#E6BF29"/><circle cx="51.50" cy="12.00" r="5.50" fill="#52C12B"/></svg></svg>
