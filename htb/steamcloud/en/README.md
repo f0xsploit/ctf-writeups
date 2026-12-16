@@ -11,7 +11,7 @@ cves: []
 tags:
   tech:    [kubernetes, minikube, etcd, kubelet, kube-apiserver, nginx]
   vuln:    [anonymous-kubelet, rbac-misconfiguration, hostpath-mount, service-account-token]
-  recon:   [kubernetes-enum, api-enum, nmap-scripts]
+  recon:   [port-recon, service-enum, kubernetes-enum, api-enum, nmap-scripts]
   tools:   [nmap, curl, kubeletctl, kubectl]
   privesc: [hostpath-mount, pod-creation, service-account-token]
   post:    [container-escape, host-fs-access]
