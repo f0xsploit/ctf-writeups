@@ -22,6 +22,9 @@ tech:
   kerberos: Kerberos
   dns: DNS
   active-directory: Active Directory
+  express: Express.js
+  mongodb: MongoDB
+  xml: XML
   # CMS / apps
   magento-1: Magento 1.x
   magento-2: Magento 2.x
@@ -69,20 +72,23 @@ vuln:
   service-account-token: Token de ServiceAccount expuesto
   container-escape: Escape de contenedor
   privileged-pod: Pod privilegiado
+  nosql-injection: NoSQL Injection
+  xxe: XML External Entity (XXE)
 
 recon:
   manual-recon: Manual Recon
+  port-recon: Port Reconnaissance
+  service-enum: Service Enumeration
   nmap-scripts: Nmap NSE Scripts
+  web-enum: Web Enumeration
+  directory-fuzzing: Directory Fuzzing
+  header-analysis: HTTP Header Analysis
   smb-enum: SMB Enumeration
   ldap-enum: LDAP Enumeration
   kerberos-enum: Kerberos Enumeration
   rpc-enum: RPC Enumeration
   dns-enum: DNS Enumeration
   cms-enum: CMS Enumeration
-  web-enum: Web Enumeration
-  bloodhound: BloodHound
-  gobuster: Gobuster
-  wfuzz: Wfuzz
   kubernetes-enum: Enumeración de Kubernetes
   api-enum: Enumeración de API
 
@@ -105,6 +111,11 @@ tools:
   curl: curl
   kubectl: kubectl
   kubeletctl: kubeletctl
+  whatweb: WhatWeb
+  foxyproxy: FoxyProxy
+  netcat: Netcat
+  node: Node.js CLI
+  mongo: MongoDB Shell (mongo/mongosh)
 
 privesc:
   gtfobins-vi: "GTFOBins – vi"
@@ -112,6 +123,8 @@ privesc:
   gtfobins-find: "GTFOBins – find"
   gtfobins-less: "GTFOBins – less"
   sudo-nopasswd: sudo NOPASSWD
+  sudo: Sudo
+  credential-reuse: Credential Reuse
   suid: SUID Abuse
   path-hijacking: PATH Hijacking
   cron-abuse: Cron Abuse
@@ -137,3 +150,4 @@ post:
   file-transfer: File Transfer
   container-escape: Escape de contenedor
   host-fs-access: Acceso al filesystem del host
+  flag-read: Flag Read
