@@ -31,6 +31,7 @@ ctf-writeups/
 | Machine | Difficulty | OS | Techniques | Published | Writeup |
 |---|---|---|---|---|---|
 | [SteamCloud](https://app.hackthebox.com/machines/SteamCloud) | Easy | Linux | kubernetes, hostpath, rbac | 2026-12-06 | [EN](./htb/steamcloud/en/README.md) · [ES](./htb/steamcloud/es/README.md) |
+| [NodeBlog](https://app.hackthebox.com/machines/NodeBlog) | Easy | Linux | Express, XXE, insecure-deserialization, rce | 2026-12-16 | [EN](./htb/nodeblog/en/README.md) · [ES](./htb/nodeblog/es/README.md) |
 
 ### TryHackMe
 
